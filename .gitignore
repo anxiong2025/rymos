@@ -1,0 +1,9 @@
+# 编译产物
+*.o
+*.s
+*.out
+*.elf
+*.iso
+
+# macOS
+.DS_Store
